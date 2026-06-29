@@ -1,2 +1,1 @@
-# zk-store
-Site oficial da ZK STORE
+Upload estes arquivos ao GitHub.
